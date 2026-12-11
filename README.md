@@ -47,3 +47,5 @@ My web page: [andrevsilva](https://andvsilva.github.io/andrevsilva-dev/)
 - 📫 How to reach me andsilvadrcc@gmail.com
 - 📫: https://andsilvadrcc.gitlab.io/my-web-page-andre-vieira/
 - 📫: https://gitlab.com/andsilvadrcc/my-web-page-andre-vieira
+
+Gist script to fan velocity: https://gist.github.com/andvsilva/597579ed962f1840dd9b8b5320f236b6
